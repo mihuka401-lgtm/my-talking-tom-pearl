@@ -1,0 +1,95 @@
+<resources>
+    <string name="app_name">Мой говорящий Том Перл</string>
+
+    <!-- Rooms / Bottom Navigation -->
+    <string name="room_living">Гостиная</string>
+    <string name="room_kitchen">Кухня</string>
+    <string name="room_bath">Ванная</string>
+    <string name="room_bedroom">Спальня</string>
+
+    <!-- Needs Meters -->
+    <string name="stat_happiness">Радость</string>
+    <string name="stat_hunger">Сытость</string>
+    <string name="stat_hygiene">Чистота</string>
+    <string name="stat_energy">Бодрость</string>
+    <string name="level_label">Ур. %1$d</string>
+
+    <!-- Living Room Actions -->
+    <string name="action_talk_hold">Удерживай и говори</string>
+    <string name="action_talk_listening">Слушаю тебя...</string>
+    <string name="action_talk_repeating">Перл повторяет!</string>
+    <string name="action_joke">Шутка Перла</string>
+    <string name="action_minigame">Лови шоколад</string>
+    <string name="mic_permission_needed">Нужен доступ к микрофону, чтобы Перл повторял за тобой</string>
+    <string name="living_hint">Погладь или потыкай Перла!</string>
+
+    <!-- Kitchen -->
+    <string name="kitchen_hint">Перетащи шоколад 💩 ко рту Перла или нажми!</string>
+    <string name="treat_milk_choco">Молочный</string>
+    <string name="treat_dark_choco">Тёмный</string>
+    <string name="treat_nutty_choco">С орехами</string>
+    <string name="treat_gold_choco">Золотой</string>
+    <string name="kitchen_mode_plate">Тарелка 💩</string>
+    <string name="kitchen_mode_mixer">Коктейли 🥤</string>
+    <string name="mixer_hint">Добавь шоколад и жёлтую воду, затем смешай!</string>
+    <string name="mixer_add_yellow_water">Жёлтая вода</string>
+    <string name="mixer_blend_action">Смешать!</string>
+    <string name="mixer_blending">Взбиваем...</string>
+    <string name="mixer_clear">Очистить</string>
+    <string name="mixer_feed_pearl">Угостить Перла!</string>
+    <string name="mixer_empty_cup">Выбери ингредиенты ниже</string>
+
+    <!-- Bathroom -->
+    <string name="bath_hint">Намыль губкой, а потом смой жёлтой водой!</string>
+    <string name="tool_sponge">Губка</string>
+    <string name="tool_shower">Жёлтый душ</string>
+    <string name="tool_splash">Плюх!</string>
+
+    <!-- Bedroom -->
+    <string name="bedroom_hint_awake">Выключи лампу, чтобы уложить Перла спать</string>
+    <string name="bedroom_hint_sleep">Тсс... Перл сладко спит</string>
+    <string name="lamp_turn_off">Выключить свет</string>
+    <string name="lamp_turn_on">Разбудить Перла</string>
+
+    <!-- Mini-game -->
+    <string name="minigame_title">Лови 💩-шоколад!</string>
+    <string name="minigame_score">Счёт: %1$d</string>
+    <string name="minigame_time">Время: %1$d с</string>
+    <string name="minigame_close">Выйти</string>
+    <string name="minigame_finish_title">Отличная игра!</string>
+    <string name="minigame_finish_reward">Собрано %1$d конфет (+%2$d монет)</string>
+    <string name="minigame_play_again">Ещё раз</string>
+    <string name="minigame_chooser_title">Игры с Перлом 🎮</string>
+    <string name="minigame_catch_desc">Лови падающие 💩-шоколадки</string>
+    <string name="minigame_bubbles_title">Лопай жёлтые пузыри!</string>
+    <string name="minigame_bubbles_desc">Лопай пузыри и избегай бомб</string>
+    <string name="minigame_bubbles_reward">Набрано %1$d очков (+%2$d монет)</string>
+
+    <!-- Wardrobe & Shop & Recipes & HUD -->
+    <string name="wardrobe_title">Магазин Перла 🛍️</string>
+    <string name="shop_tab_style">Стиль 👕</string>
+    <string name="shop_tab_furniture">Мебель 🛋️</string>
+    <string name="shop_tab_boosters">Бонусы ⚡</string>
+    <string name="wardrobe_equipped">Надето</string>
+    <string name="wardrobe_equip">Надеть</string>
+    <string name="furniture_selected">Установлено</string>
+    <string name="furniture_select">Поставить</string>
+    <string name="wardrobe_buy">Купить %1$d 🪙</string>
+    <string name="pearl_milk_label">Молочко Перла</string>
+    <string name="mixer_add_milk">Молочко 🥛</string>
+    <string name="recipe_book_title">Книга рецептов 📖</string>
+    <string name="recipe_book_progress">Открыто рецептов: %1$d из %2$d</string>
+    <string name="recipe_locked_name">Неизвестный микс ???</string>
+    <string name="gift_claim_button">Подарок!</string>
+
+    <!-- Accessibility Content Descriptions -->
+    <string name="cd_pearl_character">Том Перл</string>
+    <string name="cd_coins">Перл-коины</string>
+    <string name="cd_lamp">Прикроватная лампа</string>
+    <string name="cd_sponge">Мыльная губка</string>
+    <string name="cd_shower">Душ с жёлтой водой</string>
+    <string name="cd_mic">Микрофон</string>
+    <string name="cd_sound_toggle">Звук</string>
+    <string name="cd_wardrobe">Магазин Перла</string>
+    <string name="cd_gift">Ежедневный подарок</string>
+</resources>

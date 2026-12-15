@@ -1,0 +1,6 @@
+{
+  "name": "Мой говорящий Том Перл",
+  "description": "Весёлый виртуальный питомец Том Перл: кормите 💩-шоколадом, купайте в жёлтой воде, укладывайте спать и разговаривайте с ним.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

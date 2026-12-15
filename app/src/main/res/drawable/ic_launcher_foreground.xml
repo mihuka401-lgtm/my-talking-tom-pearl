@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Outer speech bubble centered inside 66dp safe zone (coords ~5..19 in 24x24) -->
+    <path
+        android:fillColor="#FFFDF7"
+        android:pathData="M12,5.5C8.13,5.5 5,8.22 5,11.58C5,13.38 5.91,14.99 7.36,16.1L6.7,18.7L9.45,17.27C10.25,17.52 11.11,17.66 12,17.66C15.87,17.66 19,14.94 19,11.58C19,8.22 15.87,5.5 12,5.5Z" />
+    <!-- Playful smiling eyes & grin / pearl accent inside bubble -->
+    <path
+        android:fillColor="#5C3317"
+        android:pathData="M9.6,10.3A0.9,0.9 0 1,1 9.6,12.1A0.9,0.9 0 1,1 9.6,10.3ZM14.4,10.3A0.9,0.9 0 1,1 14.4,12.1A0.9,0.9 0 1,1 14.4,10.3ZM9.2,13.4C9.8,14.6 10.9,15.2 12,15.2C13.1,15.2 14.2,14.6 14.8,13.4L13.7,13.0C13.3,13.7 12.7,14.0 12,14.0C11.3,14.0 10.7,13.7 10.3,13.0Z" />
+</vector>
